@@ -549,6 +549,4 @@ Desenvolvido como **projeto final da disciplina CEL080 — Software Embarcado**,
 
 **Professor:** Leandro Manso.
 
-**Integrantes:** preencher com nomes e, se desejado, links para seus perfis no GitHub.
-
-**Nota:** este README descreve o firmware e as interfaces com base na versão final compartilhada. Os nomes de arquivos, a disponibilidade de componentes de terceiros e os valores efetivamente montados devem ser conferidos ao publicar o repositório.
+**Integrantes:** [Arthur Leite](https://github.com/Leite02) e [Gabriel Mozzer](https://github.com/mozzer064)
