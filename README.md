@@ -8,7 +8,6 @@ O sistema é um protótipo de estacionamento com **três vagas monitoradas por s
 
 O firmware foi desenvolvido em **C**, utilizando **ESP-IDF e FreeRTOS**. Não utiliza o framework Arduino.
 
-> **Escopo deste README:** a descrição da lógica foi conferida nos arquivos finais `main.c`, `controle.c/.h`, `comando.c/.h`, `CMakeLists.txt` e `Kconfig.projbuild`. Os componentes externos `wifi`, `my_mqtt` e `oled` são referenciados, mas suas implementações não fazem parte dos arquivos de código-fonte analisados. Para reproduzir a compilação, eles precisam estar disponíveis no projeto.
 
 ---
 
