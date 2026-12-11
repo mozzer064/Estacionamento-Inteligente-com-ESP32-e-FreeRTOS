@@ -1,0 +1,4 @@
+dependencies:
+  esp-idf-lib/dht: "1.2.2"
+  idf:
+    version: ">=4.1.0"

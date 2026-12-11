@@ -1,0 +1,36 @@
+dependencies:
+  esp-idf-lib/dht:
+    component_hash: d095cac68fcca3310feb8cdce333ce8952bd42adacb8814c39fdeef7383decdb
+    dependencies:
+    - name: esp-idf-lib/esp_idf_lib_helpers
+      registry_url: https://components.espressif.com
+      require: private
+      version: '*'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.2.2
+  esp-idf-lib/esp_idf_lib_helpers:
+    component_hash: 2b46288d7500846fe9f5ca7bfa2597067de9e38d94fb0d6ff834639ab02734ba
+    dependencies: []
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.4.2
+  idf:
+    source:
+      type: idf
+    version: 5.2.6
+  protocol_examples_common:
+    dependencies: []
+    source:
+      path: C:\Users\Label\esp\v5.2\esp-idf\examples\common_components\protocol_examples_common
+      type: local
+    version: '*'
+direct_dependencies:
+- esp-idf-lib/dht
+- idf
+- protocol_examples_common
+manifest_hash: cbf975c460681b70e33844e8510fefee5263a097af87454f41942099c4a3f2f6
+target: esp32
+version: 2.0.0
